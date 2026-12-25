@@ -1,0 +1,122 @@
+[
+  {
+    "id": "openstreetmap",
+    "name": {
+      "en": "OpenStreetMap (OSM) via HOTOSM / HDX",
+      "fa": "اوپن‌استریت‌مپ (OSM) از طریق HOTOSM / HDX"
+    },
+    "providerType": "open_geodata",
+    "integrationStatus": "ENABLED",
+    "dataAvailability": "FOUND",
+    "license": "ODbL 1.0",
+    "attributionRequired": true,
+    "intendedUse": {
+      "en": "Verified December 2026 Iran snapshots (airports, ports, healthcare, finance, education, commerce POIs) and 31-province administrative borders.",
+      "fa": "نسخه تأییدشده آذر ۱۴۰۵ (دسامبر ۲۰۲۶) شامل فرودگاه‌ها، بنادر، درمان، مالی، آموزش، اصناف/خدمات و مرزهای واقعی ۳۱ استان ایران."
+    },
+    "limitations": {
+      "en": "Crowd-sourced coverage varies between metropolitan centers and smaller counties; interactive browser catalog loads stratified extracts alongside full national census counts (185,602 named POIs).",
+      "fa": "پوشش جمع‌سپاری‌شده در کلان‌شهرها کامل‌تر از شهرستان‌های کوچک است؛ کاتالوگ تعاملی مرورگر نمونه طبقه‌بندی‌شده ۲٬۸۷۵ رکورد واقعی را همراه با سرشماری کل (۱۸۵٬۶۰۲ نقطه نام‌دار) بارگذاری می‌کند."
+    },
+    "refreshStrategy": {
+      "en": "Versioned local snapshot (HOTOSM-IRN-2026-12-02) reproducible via scripts/build-iran-open-data.py. No uncontrolled live Overpass requests.",
+      "fa": "اسنپ‌شات محلی نسخه‌دار (HOTOSM-IRN-2026-12-02) قابل بازتولید از طریق اسکریپت ETL؛ بدون فشار یا درخواست زنده به Overpass."
+    }
+  },
+  {
+    "id": "geofabrik-iran",
+    "name": {
+      "en": "Geofabrik Iran Extracts",
+      "fa": "استخراج‌های منطقه‌ای ایران از Geofabrik"
+    },
+    "providerType": "batch_extract",
+    "integrationStatus": "DISABLED_PHASE_0",
+    "dataAvailability": "SOURCE_UNAVAILABLE",
+    "license": "ODbL 1.0 (derived from OpenStreetMap)",
+    "attributionRequired": true,
+    "intendedUse": {
+      "en": "Offline bulk PBF snapshots for server-side indexing and full-country spatial joins.",
+      "fa": "نسخه‌های آفلاین و حجیم PBF برای نمایه‌سازی سمت سرور و اتصال مکانی کل کشور."
+    },
+    "limitations": {
+      "en": "Large PBF archive requiring backend ETL pipeline before browser consumption.",
+      "fa": "حجم بالای فایل PBF؛ نیازمند خط لوله ETL سمت سرور پیش از استفاده در مرورگر."
+    },
+    "refreshStrategy": {
+      "en": "Optional monthly server-side ingestion when a backend is introduced.",
+      "fa": "به‌روزرسانی ماهانه اختیاری در صورت افزودن بک‌اند در آینده."
+    }
+  },
+  {
+    "id": "ocha-hdx-boundaries",
+    "name": {
+      "en": "OCHA / HDX Administrative Boundaries & OSM ADM1",
+      "fa": "مرزهای اداری OCHA / HDX و مرز ۳۱ استان OSM"
+    },
+    "providerType": "administrative_boundaries",
+    "integrationStatus": "ENABLED",
+    "dataAvailability": "FOUND",
+    "license": "ODbL 1.0 (OSM ADM1 polygons) / CC BY-IGO (OCHA COD-AB)",
+    "attributionRequired": true,
+    "intendedUse": {
+      "en": "Simplified real 31-province boundary polygons (admin_level=4) loaded offline for interactive map choropleths and regional filtering.",
+      "fa": "چندضلعی‌های واقعی و ساده‌سازی‌شده مرز ۳۱ استان ایران (سطح اداری ۴) برای نمایش رنگ‌آمیزی چگالی و فیلتر استانی روی نقشه."
+    },
+    "limitations": {
+      "en": "ADM1 province polygons are loaded locally; county-level ADM2 polygons remain an optional future import.",
+      "fa": "مرز ۳۱ استان به‌صورت محلی بارگذاری شده است؛ مرزهای شهرستان‌ها (ADM2) به‌عنوان لایه اختیاری آتی قابل افزودن است."
+    },
+    "refreshStrategy": {
+      "en": "Bundled static GeoJSON (57 KB, Douglas-Peucker 0.014°) served from /data/ir-provinces-boundaries.json.",
+      "fa": "فایل GeoJSON بهینه‌سازی‌شده (۵۷ کیلوبایت) بارگذاری‌شده از مسیر محلی /data/ir-provinces-boundaries.json."
+    }
+  },
+  {
+    "id": "user-provided-datasets",
+    "name": {
+      "en": "User-Provided Datasets (CSV, JSON, GeoJSON)",
+      "fa": "مجموعه‌داده‌های کاربر (CSV، JSON، GeoJSON)"
+    },
+    "providerType": "user_upload",
+    "integrationStatus": "ENABLED",
+    "dataAvailability": "FOUND",
+    "license": "User-retained ownership & compliance responsibility",
+    "attributionRequired": false,
+    "intendedUse": {
+      "en": "Private research spreadsheets, survey exports, and local geographic layers merged seamlessly alongside open datasets.",
+      "fa": "فایل‌های پژوهشی، خروجی‌های پیمایش و لایه‌های مکانی اختصاصی کاربران در کنار داده‌های باز."
+    },
+    "limitations": {
+      "en": "Schema consistency, coordinate accuracy, and licensing are validated locally in the browser at import time.",
+      "fa": "سازگاری ساختار، دقت مختصات و مجوز استفاده هنگام ورود فایل به‌صورت محلی بررسی می‌شود."
+    },
+    "refreshStrategy": {
+      "en": "On-demand local import persisted in browser IndexedDB.",
+      "fa": "ورود درخواستی محلی با ذخیره‌سازی پایدار در IndexedDB مرورگر."
+    }
+  },
+  {
+    "id": "future-providers",
+    "name": {
+      "en": "Future Commercial & Institutional Providers",
+      "fa": "ارائه‌دهندگان تجاری و نهادی آتی"
+    },
+    "providerType": "future_adapter",
+    "integrationStatus": "PLANNED_ONLY",
+    "dataAvailability": "SOURCE_UNAVAILABLE",
+    "license": "To be evaluated per provider contract",
+    "attributionRequired": true,
+    "intendedUse": {
+      "en": "Optional pluggable adapters using the provider-neutral contract without changing core engines.",
+      "fa": "اتصال‌پذیری ماژولار از طریق قرارداد بی‌طرف ارائه‌دهنده بدون تغییر در هسته تحلیل."
+    },
+    "limitations": {
+      "en": "Cost, terms of service, data retention, and regional availability must be reviewed first.",
+      "fa": "هزینه، شرایط استفاده، قوانین نگهداری داده و پوشش منطقه‌ای باید ابتدا بررسی شود."
+    },
+    "refreshStrategy": {
+      "en": "Defined per adapter contract; no external commercial API connections active.",
+      "fa": "تعیین‌شده به‌ازای هر آداپتور؛ هیچ API تجاری خارجی فعال نیست."
+    }
+  }
+]

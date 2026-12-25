@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAtIso": "2026-12-25T18:44:34.000Z",
+  "snapshotDate": "2026-12-02T00:00:00.000Z",
+  "countryCode": "IR",
+  "license": "ODbL 1.0 (Open Database License)",
+  "attribution": "© OpenStreetMap contributors via HOTOSM / Humanitarian Data Exchange (HDX)",
+  "totalBundledRecords": 2875,
+  "totalRawNamedPoisInSource": 185602,
+  "boundariesFile": "/data/ir-provinces-boundaries.json",
+  "nationalStatsFile": "/data/catalog/national-stats.json",
+  "datasets": [
+    {
+      "id": "hotosm-irn-airports",
+      "file": "/data/catalog/hotosm-irn-airports.json",
+      "name": "فرودگاه‌ها و پایانه‌های هوایی ایران (OSM)",
+      "sourceId": "hotosm-irn-airports",
+      "providerName": "HOTOSM / HDX — Iran Airports (OSM)",
+      "hdxUrl": "https://data.humdata.org/dataset/hotosm_irn_airports",
+      "license": "ODbL 1.0 (Open Database License)",
+      "attribution": "© OpenStreetMap contributors via HOTOSM / Humanitarian Data Exchange (HDX)",
+      "snapshotDate": "2026-12-02T00:00:00.000Z",
+      "rawFeatureCount": 6178,
+      "namedFeatureCount": 410,
+      "bundledRecordCount": 284,
+      "sizeBytes": 330664,
+      "note": {
+        "fa": "مجموعه واقعی فرودگاه‌ها، باندها و پایانه‌های هوایی ایران استخراج‌شده از OpenStreetMap.",
+        "en": "Real Iranian aerodromes, terminals, and helipads extracted from OpenStreetMap via HDX."
+      }
+    },
+    {
+      "id": "hotosm-irn-sea-ports",
+      "file": "/data/catalog/hotosm-irn-sea-ports.json",
+      "name": "بنادر و پایانه‌های دریایی ایران (OSM)",
+      "sourceId": "hotosm-irn-sea-ports",
+      "providerName": "HOTOSM / HDX — Iran Ports & Ferry Terminals (OSM)",
+      "hdxUrl": "https://data.humdata.org/dataset/hotosm_irn_sea_ports",
+      "license": "ODbL 1.0 (Open Database License)",
+      "attribution": "© OpenStreetMap contributors via HOTOSM / Humanitarian Data Exchange (HDX)",
+      "snapshotDate": "2026-12-02T00:00:00.000Z",
+      "rawFeatureCount": 92,
+      "namedFeatureCount": 51,
+      "bundledRecordCount": 51,
+      "sizeBytes": 60394,
+      "note": {
+        "fa": "تمامی بنادر و پایانه‌های دریایی نام‌دار ثبت‌شده در OpenStreetMap ایران.",
+        "en": "All named Iranian ports and ferry terminals recorded in OpenStreetMap via HDX."
+      }
+    },
+    {
+      "id": "hotosm-irn-health",
+      "file": "/data/catalog/hotosm-irn-health.json",
+      "name": "بیمارستان‌ها، درمانگاه‌ها و داروخانه‌های ایران (OSM)",
+      "sourceId": "hotosm-irn-health",
+      "providerName": "HOTOSM / HDX — Iran Health Facilities (OSM)",
+      "hdxUrl": "https://data.humdata.org/dataset/hotosm_irn_health_facilities",
+      "license": "ODbL 1.0 (Open Database License)",
+      "attribution": "© OpenStreetMap contributors via HOTOSM / Humanitarian Data Exchange (HDX)",
+      "snapshotDate": "2026-12-02T00:00:00.000Z",
+      "rawFeatureCount": 18878,
+      "namedFeatureCount": 17922,
+      "bundledRecordCount": 560,
+      "sizeBytes": 662079,
+      "note": {
+        "fa": "نمونه طبقه‌بندی‌شده واقعی در سراسر ۳۱ استان از مجموع مراکز درمانی OpenStreetMap ایران (اولویت با بیمارستان‌ها و درمانگاه‌ها).",
+        "en": "Stratified real sample across all 31 provinces from OSM Iran health facilities (prioritizing hospitals, clinics, and pharmacies)."
+      }
+    },
+    {
+      "id": "hotosm-irn-finance",
+      "file": "/data/catalog/hotosm-irn-finance.json",
+      "name": "بانک‌ها و خدمات مالی ایران (OSM)",
+      "sourceId": "hotosm-irn-finance",
+      "providerName": "HOTOSM / HDX — Iran Financial Services (OSM)",
+      "hdxUrl": "https://data.humdata.org/dataset/hotosm_irn_financial_services",
+      "license": "ODbL 1.0 (Open Database License)",
+      "attribution": "© OpenStreetMap contributors via HOTOSM / Humanitarian Data Exchange (HDX)",
+      "snapshotDate": "2026-12-02T00:00:00.000Z",
+      "rawFeatureCount": 17455,
+      "namedFeatureCount": 13861,
+      "bundledRecordCount": 430,
+      "sizeBytes": 492958,
+      "note": {
+        "fa": "نمونه طبقه‌بندی‌شده واقعی در سراسر ۳۱ استان از بانک‌ها و خدمات مالی OpenStreetMap ایران.",
+        "en": "Stratified real sample across all 31 provinces from OSM Iran financial services."
+      }
+    },
+    {
+      "id": "hotosm-irn-education",
+      "file": "/data/catalog/hotosm-irn-education.json",
+      "name": "دانشگاه‌ها و مراکز آموزشی ایران (OSM)",
+      "sourceId": "hotosm-irn-education",
+      "providerName": "HOTOSM / HDX — Iran Education Facilities (OSM)",
+      "hdxUrl": "https://data.humdata.org/dataset/hotosm_irn_education_facilities",
+      "license": "ODbL 1.0 (Open Database License)",
+      "attribution": "© OpenStreetMap contributors via HOTOSM / Humanitarian Data Exchange (HDX)",
+      "snapshotDate": "2026-12-02T00:00:00.000Z",
+      "rawFeatureCount": 25103,
+      "namedFeatureCount": 18909,
+      "bundledRecordCount": 430,
+      "sizeBytes": 524725,
+      "note": {
+        "fa": "نمونه طبقه‌بندی‌شده واقعی در سراسر ۳۱ استان (اولویت با دانشگاه‌ها و دانشکده‌ها) از OpenStreetMap ایران.",
+        "en": "Stratified real sample across all 31 provinces (prioritizing universities and colleges) from OSM Iran."
+      }
+    },
+    {
+      "id": "hotosm-irn-commerce-poi",
+      "file": "/data/catalog/hotosm-irn-commerce-poi.json",
+      "name": "اصناف، رستوران‌ها، اقامتگاه‌ها و خدمات ایران (OSM)",
+      "sourceId": "hotosm-irn-poi",
+      "providerName": "HOTOSM / HDX — Iran Points of Interest (OSM)",
+      "hdxUrl": "https://data.humdata.org/dataset/hotosm_irn_points_of_interest",
+      "license": "ODbL 1.0 (Open Database License)",
+      "attribution": "© OpenStreetMap contributors via HOTOSM / Humanitarian Data Exchange (HDX)",
+      "snapshotDate": "2026-12-02T00:00:00.000Z",
+      "rawFeatureCount": 274448,
+      "namedFeatureCount": 185602,
+      "bundledRecordCount": 1120,
+      "sizeBytes": 1326607,
+      "note": {
+        "fa": "نمونه واقعی طبقه‌بندی‌شده از رستوران‌ها، فروشگاه‌ها، هتل‌ها، مراکز فرهنگی، خدمات شخصی/تخصصی و سوخت/خودرو در ۳۱ استان.",
+        "en": "Stratified real sample of restaurants, shops, hotels, cultural venues, personal/professional services, and automotive POIs across all 31 provinces."
+      }
+    }
+  ]
+}

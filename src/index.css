@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Vazirmatn", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas-light: #f8fafc;
+  --color-canvas-dark: #0b1120;
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #111827;
+  --color-accent: #0e7490;
+  --color-accent-hover: #155e75;
+  --color-accent-dark: #38bdf8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  html[lang="en"] {
+    font-family: var(--font-display);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-canvas-light);
+    color: #0f172a;
+  }
+
+  .dark body {
+    background-color: var(--color-canvas-dark);
+    color: #f1f5f9;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  @media print {
+    aside,
+    header,
+    footer,
+    .no-print {
+      display: none !important;
+    }
+
+    main {
+      max-width: 100% !important;
+      padding: 0 !important;
+    }
+  }
+}

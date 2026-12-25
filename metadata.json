@@ -1,0 +1,6 @@
+{
+  "name": "MAPINTEL IR",
+  "description": "Iran-focused Geographic and Market Intelligence Platform — Phase 0 Foundation & Iran Configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

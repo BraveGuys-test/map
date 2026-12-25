@@ -1,0 +1,172 @@
+[
+  {
+    "id": "food-and-restaurants",
+    "code": "FOOD",
+    "name": {
+      "en": "Food and Restaurants",
+      "fa": "غذا و رستوران‌ها"
+    },
+    "description": {
+      "en": "Restaurants, cafes, bakeries, traditional kitchens, and food retail.",
+      "fa": "رستوران‌ها، کافه‌ها، نانوایی‌ها، آشپزخانه‌های سنتی و مراکز تهیه غذا."
+    },
+    "sampleSubcategories": {
+      "en": ["Restaurants", "Cafes", "Bakeries", "Fast Food"],
+      "fa": ["رستوران", "کافه", "نانوایی", "فست‌فود"]
+    },
+    "order": 1
+  },
+  {
+    "id": "shopping-and-retail",
+    "code": "RETAIL",
+    "name": {
+      "en": "Shopping and Retail",
+      "fa": "خرید و خرده‌فروشی"
+    },
+    "description": {
+      "en": "Supermarkets, apparel stores, electronics, pharmacies' retail, and specialty shops.",
+      "fa": "سوپرمارکت‌ها، پوشاک، لوازم الکترونیکی و فروشگاه‌های تخصصی."
+    },
+    "sampleSubcategories": {
+      "en": ["Supermarkets", "Apparel", "Electronics", "Bookstores"],
+      "fa": ["سوپرمارکت", "پوشاک", "الکترونیک", "کتاب‌فروشی"]
+    },
+    "order": 2
+  },
+  {
+    "id": "healthcare",
+    "code": "HEALTH",
+    "name": {
+      "en": "Healthcare",
+      "fa": "سلامت و درمان"
+    },
+    "description": {
+      "en": "Hospitals, clinics, pharmacies, dental practices, and diagnostic laboratories.",
+      "fa": "بیمارستان‌ها، درمانگاه‌ها، داروخانه‌ها، دندان‌پزشکی و آزمایشگاه‌ها."
+    },
+    "sampleSubcategories": {
+      "en": ["Hospitals", "Clinics", "Pharmacies", "Laboratories"],
+      "fa": ["بیمارستان", "درمانگاه", "داروخانه", "آزمایشگاه"]
+    },
+    "order": 3
+  },
+  {
+    "id": "education",
+    "code": "EDU",
+    "name": {
+      "en": "Education",
+      "fa": "آموزش"
+    },
+    "description": {
+      "en": "Schools, universities, language institutes, and vocational training centers.",
+      "fa": "مدارس، دانشگاه‌ها، آموزشگاه‌های زبان و مراکز فنی‌وحرفه‌ای."
+    },
+    "sampleSubcategories": {
+      "en": ["Schools", "Universities", "Language Institutes", "Libraries"],
+      "fa": ["مدرسه", "دانشگاه", "آموزشگاه زبان", "کتابخانه"]
+    },
+    "order": 4
+  },
+  {
+    "id": "transportation-and-automotive",
+    "code": "TRANSPORT",
+    "name": {
+      "en": "Transportation and Automotive",
+      "fa": "حمل‌ونقل و خودرو"
+    },
+    "description": {
+      "en": "Transit hubs, fuel stations, auto repair shops, dealerships, and parking.",
+      "fa": "پایانه‌های حمل‌ونقل، پمپ بنزین‌ها، تعمیرگاه‌ها، نمایندگی‌ها و پارکینگ‌ها."
+    },
+    "sampleSubcategories": {
+      "en": ["Fuel Stations", "Auto Repair", "Transit Hubs", "Parking"],
+      "fa": ["پمپ بنزین", "تعمیرگاه خودرو", "پایانه حمل‌ونقل", "پارکینگ"]
+    },
+    "order": 5
+  },
+  {
+    "id": "financial-services",
+    "code": "FINANCE",
+    "name": {
+      "en": "Financial Services",
+      "fa": "خدمات مالی"
+    },
+    "description": {
+      "en": "Banks, ATMs, insurance offices, exchange bureaus, and investment firms.",
+      "fa": "بانک‌ها، خودپردازها، دفاتر بیمه، صرافی‌ها و شرکت‌های سرمایه‌گذاری."
+    },
+    "sampleSubcategories": {
+      "en": ["Banks", "ATMs", "Insurance", "Exchange Bureaus"],
+      "fa": ["بانک", "خودپرداز", "بیمه", "صرافی"]
+    },
+    "order": 6
+  },
+  {
+    "id": "personal-services",
+    "code": "PERSONAL",
+    "name": {
+      "en": "Personal Services",
+      "fa": "خدمات شخصی"
+    },
+    "description": {
+      "en": "Barbershops, salons, laundry and dry cleaning, tailoring, and repair services.",
+      "fa": "آرایشگاه‌ها، سالن‌ها، خشکشویی‌ها، خیاطی‌ها و خدمات تعمیرات خرد."
+    },
+    "sampleSubcategories": {
+      "en": ["Salons & Barbers", "Dry Cleaning", "Tailoring", "Device Repair"],
+      "fa": ["آرایشگاه", "خشکشویی", "خیاطی", "تعمیرات"]
+    },
+    "order": 7
+  },
+  {
+    "id": "accommodation",
+    "code": "LODGING",
+    "name": {
+      "en": "Accommodation",
+      "fa": "اقامت و گردشگری"
+    },
+    "description": {
+      "en": "Hotels, guesthouses, ecolodges, serviced apartments, and hostels.",
+      "fa": "هتل‌ها، مهمانسراها، اقامتگاه‌های بوم‌گردی و هاستل‌ها."
+    },
+    "sampleSubcategories": {
+      "en": ["Hotels", "Ecolodges", "Guesthouses", "Apartments"],
+      "fa": ["هتل", "اقامتگاه بوم‌گردی", "مهمانسرا", "هتل‌آپارتمان"]
+    },
+    "order": 8
+  },
+  {
+    "id": "recreation-and-fitness",
+    "code": "RECREATION",
+    "name": {
+      "en": "Recreation and Fitness",
+      "fa": "تفریح و ورزش"
+    },
+    "description": {
+      "en": "Gyms, sports complexes, parks, cinemas, museums, and cultural venues.",
+      "fa": "باشگاه‌های ورزشی، پارک‌ها، سینماها، موزه‌ها و مراکز فرهنگی."
+    },
+    "sampleSubcategories": {
+      "en": ["Gyms", "Sports Complexes", "Parks", "Cinemas & Museums"],
+      "fa": ["باشگاه ورزشی", "مجموعه ورزشی", "پارک", "سینما و موزه"]
+    },
+    "order": 9
+  },
+  {
+    "id": "professional-services",
+    "code": "PROFESSIONAL",
+    "name": {
+      "en": "Professional Services",
+      "fa": "خدمات تخصصی و حرفه‌ای"
+    },
+    "description": {
+      "en": "Legal offices, accounting firms, engineering consultancies, agencies, and IT firms.",
+      "fa": "دفاتر حقوقی، حسابداری، مشاوران مهندسی، آژانس‌ها و شرکت‌های فناوری اطلاعات."
+    },
+    "sampleSubcategories": {
+      "en": ["Legal", "Accounting", "Engineering", "Technology"],
+      "fa": ["حقوقی", "حسابداری", "مهندسی", "فناوری اطلاعات"]
+    },
+    "order": 10
+  }
+]

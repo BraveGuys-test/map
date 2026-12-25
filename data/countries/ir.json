@@ -1,0 +1,73 @@
+{
+  "code": "IR",
+  "name": {
+    "en": "Iran",
+    "fa": "ایران"
+  },
+  "defaultLocale": "fa-IR",
+  "secondaryLocale": "en",
+  "supportedLocales": ["fa-IR", "en"],
+  "localeDirections": {
+    "fa-IR": "rtl",
+    "en": "ltr"
+  },
+  "timeZone": "Asia/Tehran",
+  "displayCalendar": "jalali",
+  "internalDateFormat": "ISO_8601",
+  "currencyCode": "IRR",
+  "callingCode": "+98",
+  "defaultMapCenter": {
+    "latitude": 32.4279,
+    "longitude": 53.688
+  },
+  "boundingBox": {
+    "minLat": 25.0598,
+    "minLng": 44.0327,
+    "maxLat": 39.7819,
+    "maxLng": 63.3333
+  },
+  "administrativeLevels": [
+    {
+      "level": 1,
+      "code": "PROVINCE",
+      "name": {
+        "fa": "استان",
+        "en": "Province"
+      }
+    },
+    {
+      "level": 2,
+      "code": "COUNTY",
+      "name": {
+        "fa": "شهرستان",
+        "en": "County"
+      }
+    },
+    {
+      "level": 3,
+      "code": "DISTRICT",
+      "name": {
+        "fa": "بخش",
+        "en": "District"
+      }
+    },
+    {
+      "level": 4,
+      "code": "CITY",
+      "name": {
+        "fa": "شهر",
+        "en": "City"
+      }
+    },
+    {
+      "level": 5,
+      "code": "NEIGHBORHOOD",
+      "name": {
+        "fa": "محله",
+        "en": "Neighborhood"
+      }
+    }
+  ],
+  "phase": 0,
+  "status": "CONFIGURED"
+}
